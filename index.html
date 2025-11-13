@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кафе «Вкусняшка» — Лабораторная №7</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- jQuery и jQuery UI -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jqueryui.css">
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-overlay">
+    <h1>Кафе "Уютный уголок"</h1>
+    <p>Вкусные завтраки, десерты и напитки каждый день</p>
+    <a href="#section-1" class="hero-btn">Смотреть меню</a>
+  </div>
+</header>
+
+
+  <!-- Вкладки меню -->
+  <div class="tabs-container">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="tab-1">Меню</button>
+      <button class="tab-btn" data-tab="tab-2">Отзывы</button>
+      <button class="tab-btn" data-tab="tab-3">Контакты</button>
+    </div>
+    <div class="tab-content active" id="tab-1">
+      <p>Наше меню: завтраки, десерты, напитки.</p>
+    </div>
+    <div class="tab-content" id="tab-2">
+      <p>Отзывы посетителей: читайте и вдохновляйтесь!</p>
+    </div>
+    <div class="tab-content" id="tab-3">
+      <p>Контакты: ул. Главная, 123, Тел: +373 123 456</p>
+    </div>
+  </div>
+
+  <!-- Плавная прокрутка -->
+  <nav class="menu">
+    <a href="#section-1">Завтраки</a>
+    <a href="#section-2">Десерты</a>
+    <a href="#section-3">Напитки</a>
+  </nav>
+
+  <!-- Секции с фото и описанием -->
+  <div id="section-1" class="section">
+    <h2>Завтраки</h2>
+    <div class="dish">
+      <img src="Pancakes.jpg" alt="Блинчики">
+      <div class="dish-info">
+        <h3>Блинчики</h3>
+        <p>Нежные блинчики с медом и ягодами.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="Omelette.webp" alt="Омлет">
+      <div class="dish-info">
+        <h3>Омлет с овощами</h3>
+        <p>Сытный омлет с овощами и зеленью.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="Waffles.jpg" alt="Вафли">
+      <div class="dish-info">
+        <h3>Вафли</h3>
+        <p>Хрустящие вафли с сиропом и фруктами.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="section-2" class="section">
+    <h2>Десерты</h2>
+    <div class="dish">
+      <img src="Cake.jpg" alt="Торт">
+      <div class="dish-info">
+        <h3>Торт</h3>
+        <p>Сливочный торт с шоколадной глазурью.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="Pastries.jpg" alt="Пирожные">
+      <div class="dish-info">
+        <h3>Пирожные</h3>
+        <p>Ассорти мини-пирожных с кремом и ягодами.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="Ice Cream.jpg" alt="Мороженое">
+      <div class="dish-info">
+        <h3>Мороженое</h3>
+        <p>Домашнее мороженое с натуральными вкусами.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="section-3" class="section">
+    <h2>Напитки</h2>
+    <div class="dish">
+      <img src="Coffee.jpg" alt="Кофе">
+      <div class="dish-info">
+        <h3>Кофе</h3>
+        <p>Ароматный кофе свежего обжаривания.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="Juice.jpg" alt="Сок">
+      <div class="dish-info">
+        <h3>Свежевыжатый сок</h3>
+        <p>Апельсиновый, грейпрфрутовый, сок прямо из фруктов.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="Cocktail.jpg" alt="Коктейль">
+      <div class="dish-info">
+        <h3>Коктейль</h3>
+        <p>Освежающий фруктовый коктейль с льдом.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- AJAX-загрузка отзывов -->
+  <div class="quote-block">
+    <button id="loadQuote">Загрузить отзыв</button>
+    <blockquote id="quote">
+      <p>...</p>
+      <cite>...</cite>
+    </blockquote>
+  </div>
+
+  <!-- Перетаскиваемый элемент и календарь бронирования -->
+  <div id="draggable" class="ui-widget-content">
+    <p>Перетащи меня — ваш заказ</p>
+  </div>
+  <input type="text" id="datepicker" placeholder="Выберите дату бронирования">
+
+  <footer>
+    <p>&copy; 2025 Кафе «Вкусняшка»</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
